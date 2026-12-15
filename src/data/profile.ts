@@ -52,6 +52,7 @@ export const SKILLS = {
 
 // Project links + tech stack. Descriptions are translated in ui.ts (same order / same key).
 export const PROJECTS = [
+  { key: 'aeo', slug: 'aeo-tracker', name: 'AEO Tracker: AI Visibility Monitor', link: 'https://github.com/Umid-R/aeo-tracker-AI-visibility-tracker-', stack: ['Python', 'PostgreSQL', 'Supabase', 'GitHub Actions', 'JavaScript', 'Vercel'] },
   { key: 'air', slug: 'air-quality-pipeline', name: 'Air Quality Monitoring Pipeline', link: 'https://github.com/Umid-R/-Korea-Air-Quality-Alert-Pipeline', stack: ['Python', 'SQL', 'PostgreSQL', 'Airflow', 'Supabase', 'Docker'] },
   { key: 'qaza', slug: 'qaza-tracker', name: 'Qaza Tracker', link: 'https://github.com/Umid-R/qaza-tracker', stack: ['Python', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript'] },
   { key: 'football', slug: 'football-elt-pipeline', name: 'Football Data ELT Pipeline', link: 'https://github.com/Umid-R/Airflow-Sports-Data-Pipeline', stack: ['Python', 'SQL', 'PostgreSQL', 'Airflow'] },
@@ -69,5 +70,5 @@ export const STACK_ICON: Record<string, string> = {
   'Team lead': 'team', 'Computer Vision': 'eye', TensorFlow: 'tensorflow', OpenCV: 'opencv',
   MediaPipe: 'eye', Linux: 'linux', SQLite: 'sqlite', aiogram: 'telegram', Telegram: 'telegram',
   Vercel: 'vercel', Railway: 'railway', systemd: 'linux', 'Data Modeling': 'database', NumPy: 'numpy',
-  pandas: 'pandas', 'scikit-learn': 'scikitlearn',
+  pandas: 'pandas', 'scikit-learn': 'scikitlearn', 'GitHub Actions': 'githubactions', JavaScript: 'javascript',
 };

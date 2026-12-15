@@ -67,6 +67,7 @@ export const ui: Record<Lang, UI> = {
     noPosts: 'No posts yet.',
     postsInEnglish: '',
     projects: {
+      aeo: 'Asks ChatGPT, Gemini and Claude the same 20 questions every day and measures which brands they recommend: visibility, order, consistency and sentiment, on a live dashboard. Runs automatically on GitHub Actions.',
       air: 'Automated ELT pipeline for real-time air quality data from the AirKorea API. Bronze/Silver/Gold layers in Supabase, hourly Airflow runs, and alerts posted to X when the air gets hazardous.',
       qaza: 'Web app and Telegram bot for tracking missed prayers, with real users. FastAPI backend, React + TypeScript frontend.',
       football: 'ELT pipeline that ingests football data, cleans and standardizes it, and builds analytical tables for performance insights.',
@@ -112,6 +113,7 @@ export const ui: Record<Lang, UI> = {
     noPosts: 'Пока нет постов.',
     postsInEnglish: 'Посты пока только на английском.',
     projects: {
+      aeo: 'Каждый день задаёт ChatGPT, Gemini и Claude одни и те же 20 вопросов и измеряет, какие бренды они рекомендуют: видимость, порядок, стабильность и тональность на живом дашборде. Работает автоматически на GitHub Actions.',
       air: 'Автоматический ELT-пайплайн для данных о качестве воздуха в реальном времени из AirKorea API. Слои Bronze/Silver/Gold в Supabase, ежечасный запуск через Airflow и оповещения в X, когда воздух становится опасным.',
       qaza: 'Веб-приложение и Telegram-бот для учёта пропущенных намазов, с реальными пользователями. Бэкенд на FastAPI, фронтенд на React + TypeScript.',
       football: 'ELT-пайплайн: загружает футбольные данные, очищает и стандартизирует их и строит аналитические таблицы.',
@@ -157,6 +159,7 @@ export const ui: Record<Lang, UI> = {
     noPosts: '아직 글이 없습니다.',
     postsInEnglish: '글은 현재 영어로만 작성되어 있습니다.',
     projects: {
+      aeo: '매일 ChatGPT, Gemini, Claude에게 같은 질문 20개를 묻고 어떤 브랜드를 추천하는지 측정합니다. 노출도, 언급 순서, 일관성, 감성을 실시간 대시보드로 보여주며 GitHub Actions로 자동 실행됩니다.',
       air: 'AirKorea API의 실시간 대기질 데이터를 처리하는 자동 ELT 파이프라인. Supabase에 Bronze/Silver/Gold 계층을 두고 Airflow로 매시간 실행하며, 대기질이 위험해지면 X에 경보를 올립니다.',
       qaza: '놓친 기도를 기록하는 웹 앱과 텔레그램 봇으로, 실제 사용자가 있습니다. 백엔드는 FastAPI, 프론트엔드는 React + TypeScript.',
       football: '축구 데이터를 수집·정제·표준화하고 성과 분석용 테이블을 만드는 ELT 파이프라인.',
@@ -202,6 +205,7 @@ export const ui: Record<Lang, UI> = {
     noPosts: "Hozircha postlar yo'q.",
     postsInEnglish: 'Postlar hozircha faqat ingliz tilida.',
     projects: {
+      aeo: "Har kuni ChatGPT, Gemini va Claude'ga bir xil 20 ta savol beradi va ular qaysi brendlarni tavsiya qilishini o'lchaydi: ko'rinish, tartib, barqarorlik va ohang, jonli dashboardda. GitHub Actions'da avtomatik ishlaydi.",
       air: "AirKorea API'dan real vaqtdagi havo sifati ma'lumotlari uchun avtomatlashtirilgan ELT pipeline. Supabase'da Bronze/Silver/Gold qatlamlari, Airflow orqali har soatlik ishga tushirish va havo xavfli bo'lganda X'ga ogohlantirishlar.",
       qaza: "O'tkazib yuborilgan namozlarni hisoblash uchun veb-ilova va Telegram bot, real foydalanuvchilari bor. Backend — FastAPI, frontend — React + TypeScript.",
       football: "Futbol ma'lumotlarini yuklaydigan, tozalaydigan, standartlashtiradigan va tahlil uchun jadvallar quradigan ELT pipeline.",
